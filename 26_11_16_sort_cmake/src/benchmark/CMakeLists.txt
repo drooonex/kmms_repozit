@@ -1,0 +1,2 @@
+add_executable(sort_benchmark benchmark.cpp)
+target_link_libraries(sort_benchmark PRIVATE sort_library)
